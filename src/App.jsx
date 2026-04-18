@@ -2,7 +2,7 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
-import IkopeaLogo from './assets/Ikopea_Logo.svg'
+import Header from './Components/Header'
 import './App.css'
 
 function App() {
@@ -10,17 +10,7 @@ function App() {
 
   return (
     <>
-      <section id="header">
-        <div className="hero">
-          <img src={IkopeaLogo} className="base" width="170" height="179" alt="Ikopea logo" />
-        </div>
-        <div>
-          <h1>Welcome to Ikopea</h1>
-          <p>
-            What are you looking for
-          </p>
-        </div>
-      </section>
+      <Header />
 
       <div className="ticks"></div>
 
