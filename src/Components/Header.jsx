@@ -1,18 +1,31 @@
 import IkopeaLogo from '../assets/Ikopea_Logo.svg';
 
-const Header = ({ title = "Welcome to Ikopea", subtitle = "What are you looking for" }) => {
+const Header = () => {
   return (
-    <section id="header">
-      <div className="hero">
-        <img src={IkopeaLogo} className="base" width="170" height="179" alt="Ikopea logo" />
+    <header id="header">
+      <div className="logo">
+        <a href="/">
+          <img src={IkopeaLogo} alt="Ikopea logo" width="100" height="50" />
+        </a>
       </div>
-      <div>
-        <h1>{title}</h1>
-        <p>
-          {subtitle}
-        </p>
+      <nav>
+        <ul>
+            <li><a href="/products">Products</a></li>
+            <li><a href="/rooms">Rooms</a></li>
+            <li><a href="/deals">Deals</a></li>
+            <li><a href="/trends-design">Trends & Design</a></li>
+            <li><a href="/service">Service</a></li>
+        </ul>
+      </nav>
+      <div className="search">
+        <input type="text" placeholder="Search..." />
       </div>
-    </section>
+      <div className="actions">
+        <button className="login">Login</button>
+        <button className="heart">❤️</button>
+        <button className="basket">🛒</button>
+      </div>
+    </header>
   );
 };
 
