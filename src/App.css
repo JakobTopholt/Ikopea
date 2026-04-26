@@ -99,10 +99,11 @@
           font-weight: 500;
           padding: 8px 12px;
           border-radius: 4px;
-          transition: background-color 0.3s;
+          transition: text-decoration 0.3s;
 
           &:hover {
-            background-color: var(--accent-bg);
+            text-decoration: underline;
+            outline: none;
           }
         }
       }
